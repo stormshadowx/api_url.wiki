@@ -1,0 +1,1 @@
+https://apipheny.io/free-api/#apis-without-key
